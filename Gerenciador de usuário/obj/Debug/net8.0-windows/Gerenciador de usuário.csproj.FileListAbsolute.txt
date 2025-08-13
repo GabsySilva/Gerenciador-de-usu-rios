@@ -1,0 +1,18 @@
+C:\Users\gabsy\OneDrive\Área de Trabalho\Gerenciador de usuário\Gerenciador de usuário\bin\Debug\net8.0-windows\Gerenciador de usuário.exe
+C:\Users\gabsy\OneDrive\Área de Trabalho\Gerenciador de usuário\Gerenciador de usuário\bin\Debug\net8.0-windows\Gerenciador de usuário.deps.json
+C:\Users\gabsy\OneDrive\Área de Trabalho\Gerenciador de usuário\Gerenciador de usuário\bin\Debug\net8.0-windows\Gerenciador de usuário.runtimeconfig.json
+C:\Users\gabsy\OneDrive\Área de Trabalho\Gerenciador de usuário\Gerenciador de usuário\bin\Debug\net8.0-windows\Gerenciador de usuário.dll
+C:\Users\gabsy\OneDrive\Área de Trabalho\Gerenciador de usuário\Gerenciador de usuário\bin\Debug\net8.0-windows\Gerenciador de usuário.pdb
+C:\Users\gabsy\OneDrive\Área de Trabalho\Gerenciador de usuário\Gerenciador de usuário\obj\Debug\net8.0-windows\Gerenciador_de_usuário.FrmPrincipal.resources
+C:\Users\gabsy\OneDrive\Área de Trabalho\Gerenciador de usuário\Gerenciador de usuário\obj\Debug\net8.0-windows\Gerenciador_de_usuário.Properties.Resources.resources
+C:\Users\gabsy\OneDrive\Área de Trabalho\Gerenciador de usuário\Gerenciador de usuário\obj\Debug\net8.0-windows\Gerenciador de usuário.csproj.GenerateResource.cache
+C:\Users\gabsy\OneDrive\Área de Trabalho\Gerenciador de usuário\Gerenciador de usuário\obj\Debug\net8.0-windows\Gerenciador de usuário.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gabsy\OneDrive\Área de Trabalho\Gerenciador de usuário\Gerenciador de usuário\obj\Debug\net8.0-windows\Gerenciador de usuário.AssemblyInfoInputs.cache
+C:\Users\gabsy\OneDrive\Área de Trabalho\Gerenciador de usuário\Gerenciador de usuário\obj\Debug\net8.0-windows\Gerenciador de usuário.AssemblyInfo.cs
+C:\Users\gabsy\OneDrive\Área de Trabalho\Gerenciador de usuário\Gerenciador de usuário\obj\Debug\net8.0-windows\Gerenciador de usuário.csproj.CoreCompileInputs.cache
+C:\Users\gabsy\OneDrive\Área de Trabalho\Gerenciador de usuário\Gerenciador de usuário\obj\Debug\net8.0-windows\Gerenciador de usuário.dll
+C:\Users\gabsy\OneDrive\Área de Trabalho\Gerenciador de usuário\Gerenciador de usuário\obj\Debug\net8.0-windows\refint\Gerenciador de usuário.dll
+C:\Users\gabsy\OneDrive\Área de Trabalho\Gerenciador de usuário\Gerenciador de usuário\obj\Debug\net8.0-windows\Gerenciador de usuário.pdb
+C:\Users\gabsy\OneDrive\Área de Trabalho\Gerenciador de usuário\Gerenciador de usuário\obj\Debug\net8.0-windows\Gerenciador de usuário.genruntimeconfig.cache
+C:\Users\gabsy\OneDrive\Área de Trabalho\Gerenciador de usuário\Gerenciador de usuário\obj\Debug\net8.0-windows\ref\Gerenciador de usuário.dll
+C:\Users\gabsy\OneDrive\Área de Trabalho\Gerenciador de usuário\Gerenciador de usuário\obj\Debug\net8.0-windows\Gerenciador_de_usuário.frmSplash.resources
